@@ -1,0 +1,217 @@
+PROJECT: MYNTRA PULSE – WISHLIST TO PURCHASE MVP
+
+BUSINESS CONTEXT
+
+Myntra users frequently browse fashion products and add items they like to their wishlist. A wishlist is a strong expression of product interest, but adding an item does not always result in a purchase.
+
+Over time, users accumulate multiple wishlisted products and postpone their purchase decisions. This creates a gap between user intent and actual conversion.
+
+The business objective is to increase the percentage of users who purchase at least one item from their wishlist within 30 days of adding it, without using monetary incentives such as additional discounts, coupons, cashback, or price reductions.
+
+
+CORE BUSINESS METRIC
+
+30-Day Wishlist-to-Purchase Conversion
+
+Definition:
+The percentage of users who add one or more products to their wishlist and purchase at least one of those wishlisted products within 30 days of adding it.
+
+The goal is to improve this metric by reducing the barriers that prevent high-intent wishlist users from making a purchase decision.
+
+
+AI DISCOVERY FINDING
+
+The AI-powered discovery engine analyzed 1,123 public user conversations and reviews across:
+
+- Google Play Store
+- Apple App Store
+- Reddit discussions
+
+The analysis identified multiple barriers in the wishlist-to-purchase journey, including:
+
+1. Price timing uncertainty
+2. Promotional timing uncertainty
+3. Cross-brand sizing and fit ambiguity
+4. Return fee and purchase-risk concerns
+5. Product comparison and decision overload
+
+The highest-ranked opportunity was:
+
+DYNAMIC PRICE & PROMOTIONAL TIMING TRANSPARENCY
+
+The opportunity received a prioritization score of 87.8/100.
+
+Evidence from the AI discovery engine showed that 193 relevant public records were associated with price timing hesitation, sale anticipation, payday waiting, coupon timing, and users delaying purchase decisions.
+
+
+PRIMARY RESEARCH VALIDATION
+
+Primary research was conducted with eligible Myntra wishlist users.
+
+Key findings:
+
+- 4 out of 5 eligible participants cited high price or waiting for a sale as a purchase barrier.
+- 60% specifically mentioned waiting for a price drop.
+- Users often save products they genuinely like but postpone purchasing because they are uncertain whether buying now is the right time.
+- Users do not know whether a better sale, promotion, coupon event, or price drop may occur soon.
+- While waiting for a potentially better price, users may continue postponing their decision.
+- This delay can result in the desired size becoming unavailable or the product going out of stock.
+
+This behavior creates a recurring cycle:
+
+SAVE PRODUCT
+        ↓
+LIKE PRODUCT
+        ↓
+WAIT FOR A BETTER PRICE OR SALE
+        ↓
+POSTPONE PURCHASE
+        ↓
+PRODUCT/SIZE MAY GO OUT OF STOCK
+        ↓
+NO PURCHASE
+
+
+TARGET USER SEGMENT
+
+Deal-Seeking and Sale-Driven Myntra Wishlist Users
+
+These users:
+
+- Frequently add fashion products to their wishlist.
+- Have genuine interest in purchasing some saved products.
+- Are highly conscious of price and promotional timing.
+- Often wait for payday, weekend sales, coupon events, or expected price drops.
+- Delay purchase because they are uncertain whether buying now represents the right decision.
+- Risk losing access to their preferred product or size while waiting.
+
+
+THE CORE USER PROBLEM
+
+Wishlist users with genuine purchase intent often postpone buying because they lack confidence about price and promotional timing.
+
+After identifying a product they like, users ask questions such as:
+
+- Should I buy this now?
+- Will the price drop soon?
+- Is there a sale coming?
+- Should I wait until payday?
+- Is the current price a good price?
+- Will my preferred size still be available if I wait?
+
+Currently, the wishlist primarily acts as a passive collection of saved products.
+
+It does not actively help users understand the trade-off between waiting and purchasing.
+
+
+ROOT CAUSE
+
+The problem is not simply that the product is too expensive.
+
+The deeper problem is DECISION UNCERTAINTY.
+
+Users do not have enough contextual information to confidently decide between:
+
+BUY NOW
+
+or
+
+WAIT FOR A BETTER OPPORTUNITY
+
+Because the future price and promotion situation is uncertain, users postpone their decision.
+
+However, waiting introduces another risk:
+
+PRODUCT AVAILABILITY AND SIZE STOCKOUT.
+
+Users therefore face two competing uncertainties:
+
+1. If they buy now, they may miss a better price or promotion later.
+2. If they wait, their preferred size or product may become unavailable.
+
+The existing wishlist experience does not help users evaluate this trade-off.
+
+
+EXISTING USER WORKAROUNDS
+
+Users currently attempt to reduce this uncertainty by:
+
+- Repeatedly checking product prices.
+- Opening the wishlist multiple times.
+- Waiting for major Myntra sales.
+- Waiting for payday or coupon events.
+- Comparing the same product across different platforms.
+- Taking screenshots or remembering product prices.
+- Checking whether their preferred size is still available.
+
+These workarounds require repeated effort and still do not provide users with confidence about when to make a decision.
+
+
+PROBLEM STATEMENT
+
+Deal-seeking Myntra wishlist users who have genuine purchase intent often postpone purchasing products because they are uncertain about whether the current price is worth paying or whether a better promotional opportunity may occur soon.
+
+The existing wishlist is a passive bookmarking experience and does not provide enough decision support around price context, promotional timing, or the risk of preferred sizes going out of stock.
+
+As a result, users repeatedly delay their decision, creating a “Postponement–Stockout Trap” where products remain in the wishlist without converting into purchases, and in some cases become unavailable before the user decides to buy.
+
+How might we help high-intent, deal-seeking Myntra wishlist users make a confident and timely purchase decision by reducing uncertainty around price and promotional timing, while also making the risk of waiting visible, without offering additional monetary incentives?
+
+
+PRODUCT OUTCOME
+
+Reduce unnecessary purchase postponement among high-intent wishlist users.
+
+The desired behavioral change is:
+
+FROM:
+Saving a product → Waiting indefinitely → Rechecking → Continued postponement
+
+TO:
+Saving a product → Understanding the decision context → Feeling confident about buying now or waiting → Taking an informed action
+
+
+MVP HYPOTHESIS
+
+If Myntra provides contextual decision support for wishlisted products — such as current price context, promotional signals, expected shopping events, and stock/size availability risk — high-intent deal-seeking users will be able to make faster and more confident purchase decisions.
+
+This could increase the likelihood that users purchase at least one wishlisted product within 30 days, without providing any additional discount or monetary incentive.
+
+
+MVP DIRECTION
+
+The MVP will be designed as a functional Myntra mobile experience.
+
+The prototype should simulate a real Myntra-like shopping journey inside a mobile phone interface.
+
+The core MVP feature will transform the traditional passive wishlist into an active decision-support experience.
+
+Potential functionality includes:
+
+1. A wishlist containing saved fashion products.
+2. A product detail view.
+3. An AI-powered “Buy Now or Wait?” decision assistant.
+4. Current price context.
+5. Promotional or upcoming event context.
+6. Preferred size availability.
+7. Stock urgency indicators where relevant.
+8. A clear explanation of the trade-off between buying now and waiting.
+9. An AI-generated recommendation based on the available product context.
+10. A clear CTA allowing the user to continue toward purchase.
+
+The MVP should allow a user to interact with the experience rather than simply viewing static screens.
+
+
+MVP SUCCESS CRITERIA
+
+The MVP will be considered successful at the prototype level if users can:
+
+- Add or view a product in their wishlist.
+- Open a wishlisted product.
+- Access the AI decision-support feature.
+- Understand the recommendation.
+- Compare the benefit of buying now versus waiting.
+- Understand any stock or size availability risk.
+- Take an informed next action.
+
+The final deployed prototype should be publicly accessible and testable through a live URL.

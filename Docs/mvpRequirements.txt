@@ -1,0 +1,890 @@
+============================================================
+MYNTRA WISHLIST CONVERSION MVP
+PRODUCT REQUIREMENTS DOCUMENT
+============================================================
+
+PROJECT NAME:
+Myntra Wishlist Decision Assistant
+
+PROJECT TYPE:
+Functional interactive MVP / clickable product prototype
+
+PRIMARY BUSINESS GOAL:
+Increase the percentage of users who purchase at least one
+wishlisted item within 30 days of adding it.
+
+CORE METRIC:
+30-Day Wishlist-to-Purchase Conversion
+
+============================================================
+1. MVP CONTEXT
+============================================================
+
+Millions of users save fashion products to their wishlist.
+However, saving a product does not always result in a purchase.
+
+Research from the AI Discovery Engine and primary user research
+identified a key behavioural pattern:
+
+Users often wishlist products they genuinely like but postpone
+their purchase because they are uncertain about the right time
+to buy.
+
+They wait for:
+
+- A better sale
+- A price drop
+- Payday
+- A coupon or promotional event
+- Confirmation that the product is still worth buying
+
+During this waiting period, users may continue postponing their
+decision. Popular sizes or variants can eventually become
+unavailable, creating a "Postponement-Stockout Trap".
+
+The problem is not simply that users need more discounts.
+
+The key problem is:
+
+Users lack decision confidence about WHEN they should purchase a
+wishlisted product.
+
+============================================================
+2. TARGET USER
+============================================================
+
+PRIMARY USER SEGMENT:
+
+Deal-Seeking and Sale-Driven Myntra Shoppers
+
+These users:
+
+- Frequently browse fashion products
+- Add multiple products to their wishlist
+- Compare products before purchasing
+- Wait for sales, payday, coupons, or price drops
+- May postpone purchases for several days or weeks
+- Risk losing their preferred size or variant while waiting
+
+USER CHARACTERISTICS:
+
+- Active Myntra users
+- Have multiple items in their wishlist
+- Price-conscious but still interested in purchasing
+- Use wishlist as both a purchase consideration list and a
+  decision/postponement space
+- Need more confidence before completing a purchase
+
+============================================================
+3. PROBLEM STATEMENT
+============================================================
+
+Deal-seeking Myntra shoppers often add products they genuinely
+intend to purchase to their wishlist, but delay buying because
+they are uncertain whether a better price, sale, or promotion
+may become available.
+
+During this delay, users repeatedly postpone their decision
+without knowing the trade-off between waiting and purchasing now.
+
+As a result, preferred sizes or variants may go out of stock,
+and users either abandon the purchase or continue searching for
+alternatives.
+
+Myntra's current wishlist helps users save products, but it does
+not actively help users make a confident purchase decision.
+
+============================================================
+4. MVP HYPOTHESIS
+============================================================
+
+IF Myntra provides contextual decision support for wishlisted
+products by showing:
+
+- Current price context
+- Price timing signals
+- Sale/event information
+- Size/variant availability
+- Stock urgency
+- A clear recommendation to BUY NOW or WAIT
+
+THEN users will have more confidence about when to purchase.
+
+This should reduce unnecessary postponement and increase the
+likelihood of purchasing a wishlisted product within 30 days.
+
+============================================================
+5. MVP SOLUTION
+============================================================
+
+Build a new feature inside the Myntra shopping experience called:
+
+MYNTRA DECISION ASSIST
+
+The feature will help users decide what to do with products they
+have already wishlisted.
+
+Instead of simply displaying saved products, the wishlist will
+provide actionable decision intelligence.
+
+For each eligible wishlisted product, the system should provide:
+
+1. BUY NOW recommendation
+2. WAIT recommendation
+3. Price context
+4. Stock / size availability signal
+5. Reason behind the recommendation
+
+Example:
+
+"Buy now — your size has limited availability and the current
+price is close to the lowest recent price."
+
+OR
+
+"Wait — an upcoming sale event may offer a better opportunity."
+
+The system should NOT offer monetary incentives or artificially
+create new discounts.
+
+It should only help users make better decisions using available
+shopping context.
+
+============================================================
+6. MVP DESIGN APPROACH
+============================================================
+
+The MVP should feel like a real Myntra mobile application.
+
+IMPORTANT:
+
+- The experience must be displayed inside a realistic mobile
+  phone screen.
+- Desktop should show the mobile phone centered on the page.
+- The user should be able to interact with the prototype.
+- Navigation between screens must work.
+- Buttons must trigger visible actions.
+- The prototype should feel like a functional shopping product,
+  not a static presentation.
+
+Use a modern Myntra-inspired interface.
+
+Suggested design characteristics:
+
+- Clean white background
+- Myntra-inspired pink/red accent colour
+- Fashion product cards
+- Realistic clothing imagery
+- Mobile ecommerce layout
+- Bottom navigation
+- Wishlist icon
+- Product cards
+- Size selection
+- Add to Bag functionality
+
+IMPORTANT:
+Do not present this as an official Myntra product.
+This is an educational MVP prototype.
+
+============================================================
+7. CORE USER JOURNEY
+============================================================
+
+USER FLOW:
+
+STEP 1:
+User opens the Myntra-style Home screen.
+
+        ↓
+
+STEP 2:
+User browses fashion products.
+
+        ↓
+
+STEP 3:
+User opens a product.
+
+        ↓
+
+STEP 4:
+User can add the product to Wishlist.
+
+        ↓
+
+STEP 5:
+User navigates to Wishlist.
+
+        ↓
+
+STEP 6:
+Wishlist displays normal saved products.
+
+Some products will have a special:
+
+"Decision Assist"
+
+status or card.
+
+        ↓
+
+STEP 7:
+User clicks:
+
+"Why should I buy this now?"
+
+or
+
+"Help me decide"
+
+        ↓
+
+STEP 8:
+Decision Assist opens and analyzes the selected product.
+
+It shows:
+
+- Current price
+- Price context
+- Stock / size status
+- Urgency level
+- Recommendation
+- Reasoning
+
+        ↓
+
+STEP 9:
+User chooses:
+
+BUY NOW
+
+or
+
+WAIT
+
+        ↓
+
+STEP 10:
+If BUY NOW is selected:
+
+User chooses size and adds product to Bag.
+
+        ↓
+
+STEP 11:
+A confirmation state appears showing:
+
+"Great choice! Your item has been added to your bag."
+
+============================================================
+8. REQUIRED SCREENS
+============================================================
+
+SCREEN 1: HOME
+
+Purpose:
+Provide a realistic Myntra-style shopping entry point.
+
+Include:
+
+- Myntra-style header
+- Search bar
+- Categories
+- Fashion banners
+- Recommended products
+- Product cards
+- Wishlist icons
+- Bottom navigation
+
+Bottom navigation:
+
+- Home
+- Categories
+- Wishlist
+- Bag
+- Profile
+
+------------------------------------------------------------
+
+SCREEN 2: PRODUCT LISTING PAGE
+
+Purpose:
+Allow the user to browse products.
+
+Include:
+
+- Category title
+- Filter button
+- Sort button
+- Product grid
+- Product image
+- Product name
+- Brand
+- Price
+- Discount display
+- Wishlist heart icon
+
+Clicking a product opens Product Detail.
+
+------------------------------------------------------------
+
+SCREEN 3: PRODUCT DETAIL PAGE
+
+Include:
+
+- Large product image
+- Multiple image thumbnails or carousel
+- Brand name
+- Product name
+- Rating
+- Number of ratings
+- Current price
+- Original price
+- Discount percentage
+- Size selection
+- Delivery information
+- Add to Bag button
+- Wishlist button
+
+A user should be able to add this product to the Wishlist.
+
+------------------------------------------------------------
+
+SCREEN 4: WISHLIST
+
+This is the most important MVP screen.
+
+Show multiple wishlisted products.
+
+Each product card should include:
+
+- Product image
+- Product name
+- Brand
+- Current price
+- Original price
+- Selected or available size
+- Wishlist status
+
+At least 3 products should demonstrate different decision states.
+
+Example states:
+
+PRODUCT A:
+BUY NOW
+
+Reason:
+Current price is near the lowest recent range and the user's
+preferred size has limited availability.
+
+PRODUCT B:
+WAIT
+
+Reason:
+Stock is stable and an upcoming sale event may provide a better
+purchase opportunity.
+
+PRODUCT C:
+DECIDE SOON
+
+Reason:
+The product is frequently wishlisted and one size is becoming
+limited.
+
+Each product should have a visible button:
+
+"Help Me Decide"
+
+------------------------------------------------------------
+
+SCREEN 5: DECISION ASSIST
+
+This is the core MVP feature.
+
+When the user clicks "Help Me Decide", open a detailed decision
+screen or bottom sheet.
+
+Display:
+
+PRODUCT SUMMARY
+
+- Product image
+- Product name
+- Current price
+
+DECISION RECOMMENDATION
+
+Large recommendation:
+
+BUY NOW
+
+or
+
+WAIT
+
+or
+
+DECIDE SOON
+
+CONFIDENCE INDICATOR
+
+Example:
+
+Confidence: High
+
+WHY?
+
+Example explanation:
+
+"The current price is close to the lowest price range seen for
+this product. Your preferred size M has limited availability.
+Waiting may increase the risk of your size becoming unavailable."
+
+PRICE CONTEXT
+
+Example:
+
+Current Price: ₹1,799
+
+Typical Recent Range:
+₹1,699 – ₹2,199
+
+Signal:
+
+"Current price is near the lower end of its recent range."
+
+STOCK STATUS
+
+Example:
+
+Size M:
+Limited Availability
+
+Urgency:
+
+HIGH
+
+PRIMARY ACTION:
+
+BUY NOW
+
+SECONDARY ACTION:
+
+I'LL WAIT
+
+============================================================
+9. WAIT FLOW
+============================================================
+
+If the user clicks:
+
+"I'LL WAIT"
+
+Do not simply close the screen.
+
+Show a confirmation:
+
+"We'll keep an eye on this item for you."
+
+User can select what they care about:
+
+[ ] Price changes
+[ ] Preferred size availability
+[ ] Upcoming sale event
+
+Button:
+
+SAVE MY WATCH
+
+After saving, show:
+
+"Watch saved successfully."
+
+This demonstrates that the product supports users who genuinely
+want to wait rather than forcing every user to purchase.
+
+============================================================
+10. BUY NOW FLOW
+============================================================
+
+When the user clicks:
+
+BUY NOW
+
+Open size selection if a size has not already been selected.
+
+Example:
+
+SELECT SIZE
+
+XS
+S
+M
+L
+XL
+
+Display stock context.
+
+Example:
+
+M — Limited availability
+L — Available
+
+After selecting a size:
+
+Button:
+
+ADD TO BAG
+
+Clicking ADD TO BAG should:
+
+1. Add the product to the Bag
+2. Update bag count
+3. Show confirmation
+
+Confirmation:
+
+"Added to your bag."
+
+Provide:
+
+GO TO BAG
+
+============================================================
+11. BAG SCREEN
+============================================================
+
+Display:
+
+- Added product
+- Selected size
+- Quantity
+- Price
+- Delivery information
+
+Primary button:
+
+PROCEED TO BUY
+
+Clicking this can show a simple mock checkout confirmation.
+
+Example:
+
+"Prototype checkout complete"
+
+This is sufficient for the MVP because the goal is to demonstrate
+the journey from Wishlist → Decision Support → Purchase Intent.
+
+============================================================
+12. AI DECISION LOGIC
+============================================================
+
+For the MVP, use deterministic logic with realistic simulated
+data.
+
+The system should generate a recommendation based on:
+
+INPUTS:
+
+- Current price
+- Historical/recent price range
+- Size availability
+- Stock level
+- Upcoming event signal
+- Days in wishlist
+
+EXAMPLE LOGIC:
+
+IF:
+
+current price is near recent low
+AND
+preferred size availability is limited
+
+THEN:
+
+Recommendation = BUY NOW
+Urgency = HIGH
+
+------------------------------------------------------------
+
+IF:
+
+stock is stable
+AND
+an upcoming sale event is expected
+
+THEN:
+
+Recommendation = WAIT
+Urgency = LOW
+
+------------------------------------------------------------
+
+IF:
+
+product has been wishlisted for a long period
+AND
+user has repeatedly viewed the product
+AND
+stock is declining
+
+THEN:
+
+Recommendation = DECIDE SOON
+Urgency = MEDIUM
+
+IMPORTANT:
+
+The recommendation must always include an explanation.
+
+Do not show unexplained AI recommendations.
+
+============================================================
+13. DEMO PRODUCTS
+============================================================
+
+Use realistic fashion products.
+
+Create at least 6–8 products.
+
+Suggested categories:
+
+- Women's dresses
+- Shirts
+- T-shirts
+- Jeans
+- Sneakers
+- Kurtas
+- Jackets
+
+At least 3 products must be added to the Wishlist by default.
+
+Each of the 3 wishlist products should demonstrate a different
+decision outcome:
+
+1. BUY NOW
+2. WAIT
+3. DECIDE SOON
+
+Use realistic but fictional brands or clearly generic product
+data where necessary.
+
+============================================================
+14. FUNCTIONAL REQUIREMENTS
+============================================================
+
+The following interactions MUST work:
+
+HOME:
+
+- Product cards clickable
+- Navigation clickable
+
+PRODUCT:
+
+- Product image interaction
+- Wishlist toggle
+- Size selection
+- Add to Bag
+
+WISHLIST:
+
+- Open wishlist products
+- Help Me Decide button
+- Decision Assist modal/screen
+
+DECISION ASSIST:
+
+- Recommendation visible
+- Price context visible
+- Stock signal visible
+- Buy Now works
+- I'll Wait works
+- Watch preferences selectable
+- Save My Watch works
+
+BAG:
+
+- Product appears after adding
+- Selected size visible
+- Proceed to Buy button works
+
+STATE MANAGEMENT:
+
+The prototype should preserve basic state during the session.
+
+For example:
+
+- Added wishlist items remain wishlisted
+- Selected sizes remain selected
+- Added bag items remain in bag
+- Bag count updates
+
+============================================================
+15. MVP SUCCESS SCENARIO
+============================================================
+
+The evaluator should be able to test this complete journey:
+
+1. Open the deployed MVP.
+
+2. Browse the Myntra-style app.
+
+3. Navigate to Wishlist.
+
+4. Select a wishlisted product.
+
+5. Click "Help Me Decide".
+
+6. View:
+
+   - Recommendation
+   - Price context
+   - Stock signal
+   - Explanation
+
+7. Click BUY NOW.
+
+8. Select a size.
+
+9. Add the item to Bag.
+
+10. Open Bag.
+
+11. Click Proceed to Buy.
+
+The entire flow should work without requiring an external API key
+or real payment.
+
+============================================================
+16. OUT OF SCOPE
+============================================================
+
+The following are NOT required for this MVP:
+
+- Real Myntra login
+- Real payments
+- Real product inventory
+- Real-time stock APIs
+- Real historical Myntra pricing
+- Actual discount creation
+- Push notification infrastructure
+- Full checkout system
+- Real user accounts
+
+Use realistic mock data where necessary.
+
+============================================================
+17. MVP SUCCESS METRICS
+============================================================
+
+PRIMARY METRIC:
+
+30-Day Wishlist-to-Purchase Conversion
+
+Definition:
+
+Percentage of users who purchase at least one product within
+30 days of adding it to their wishlist.
+
+------------------------------------------------------------
+
+LEADING INDICATORS:
+
+1. Decision Assist Engagement Rate
+
+Percentage of eligible wishlist users who open Decision Assist.
+
+2. Decision-to-Bag Rate
+
+Percentage of Decision Assist sessions that result in Add to Bag.
+
+3. Decision-to-Purchase Intent Rate
+
+Percentage of users who click BUY NOW after viewing the
+recommendation.
+
+4. Wishlist Reactivation Rate
+
+Percentage of previously inactive wishlist products that receive
+a new interaction after using Decision Assist.
+
+------------------------------------------------------------
+
+GUARDRAIL METRICS:
+
+1. Wishlist Removal Rate
+
+Ensure users do not remove more items due to unwanted pressure.
+
+2. Recommendation Override Rate
+
+Track how often users ignore BUY NOW or WAIT recommendations.
+
+3. User Trust / Feedback
+
+Track whether users find the recommendation useful and
+understandable.
+
+============================================================
+18. MVP DEPLOYMENT REQUIREMENTS
+============================================================
+
+The application should be deployable as a public web application.
+
+Preferred deployment:
+
+Vercel
+
+The deployed application should:
+
+- Have a public URL
+- Work on desktop
+- Display the mobile app inside a phone frame
+- Be fully interactive
+- Require no login
+- Require no API key from the evaluator
+- Be accessible directly through the shared URL
+
+============================================================
+19. FINAL MVP PRINCIPLE
+============================================================
+
+The purpose of this MVP is NOT to recreate the complete Myntra
+application.
+
+The purpose is to demonstrate one focused solution to a validated
+problem:
+
+Wishlist users postpone purchase decisions because they lack
+confidence about when to buy.
+
+The MVP should demonstrate how contextual decision support can
+move users from:
+
+WISHLIST
+
+        ↓
+
+UNCERTAINTY
+
+        ↓
+
+DECISION ASSIST
+
+        ↓
+
+CONFIDENT DECISION
+
+        ↓
+
+ADD TO BAG
+
+        ↓
+
+PURCHASE INTENT
+
+============================================================
+END OF MVP REQUIREMENTS
+============================================================
