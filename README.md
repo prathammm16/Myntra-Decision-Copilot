@@ -201,3 +201,17 @@ Use the **Desktop Context Panel** (visible on large screens) to jump directly to
 - No real purchases are made — the checkout is mocked
 - State resets on "Restore Demo State" button in the Desktop Panel or Wishlist
 - Decision logic intentionally avoids monetary incentives (no coupons/cashback)
+
+
+## Scope, safety, and contribution notes
+
+A mobile-first fashion wishlist decision-assist prototype. Its documented product, price, inventory, and promotion data are simulated; it is not a live Myntra integration.
+
+- Keep credentials and populated environment files out of version control.
+- Verify third-party API, dataset, and asset terms independently.
+- Review [SECURITY.md](SECURITY.md) before reporting a vulnerability.
+- Read [CONTRIBUTING.md](CONTRIBUTING.md) before proposing changes.
+
+## Licence
+
+Original repository code and documentation are licensed under the [MIT Licence](LICENSE). This does not relicense third-party dependencies, services, datasets, or assets.
